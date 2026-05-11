@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Damietta Craft</title>
+
+  <!-- Preload LCP Image -->
+
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+
+  <!-- Brand Personality Override -->
+  <link rel="stylesheet" href="../brand-personalities/artisan-heritage.css" id="brand-theme">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__nav">
+      <a href="index.html" class="header__logo">Damietta Craft</a>
+      <nav class="header__menu" aria-label="Main Navigation">
+        <a href="gallery.html" class="nav-link">Shop</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="custom-order.html" class="nav-link">Custom Orders</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="showroom.html" class="nav-link">Showroom</a>
+      </nav>
+      <div class="header__actions">
+        <button class="nav-link" aria-label="Search">Search</button>
+        <a href="#" class="nav-link" aria-label="Wishlist">Wishlist (0)</a>
+        <a href="#" class="nav-link" aria-label="Cart">Cart (0)</a>
+        <button id="lang-toggle" class="nav-link" aria-label="Toggle Language">عربي / EN</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="header__mobile-bar" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <span>🏠</span><span>Home</span>
+    </a>
+    <a href="gallery.html" class="mobile-nav-item">
+      <span>🛋️</span><span>Gallery</span>
+    </a>
+    <a href="#" class="mobile-nav-item">
+      <span>❤️</span><span>Wishlist</span>
+    </a>
+    <a href="#" class="mobile-nav-item">
+      <span>🛒</span><span>Cart</span>
+    </a>
+    <a href="#" class="mobile-nav-item" aria-label="Menu">
+      <span>☰</span><span>Menu</span>
+    </a>
+  </nav>
+
+  <main id="main-content">
+
+    <section class="section container">
+      <div class="scroll-reveal contact-header">
+        <h1 class="contact-header__title">Get in Touch</h1>
+        <p class="contact-header__desc">We're here to help with orders, styling advice, and trade inquiries.</p>
+      </div>
+
+      <div class="grid-2 scroll-reveal">
+        <div>
+          <h2 class="contact-form__title">Send a Message</h2>
+          <form>
+            <div class="form-group">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-input">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-input">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-textarea" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <h3 class="contact-info__title">Direct Contact</h3>
+          <p class="contact-info__text"><strong>WhatsApp:</strong> <a href="https://wa.me/" class="contact-info__link">+20 100 123 4567</a></p>
+          <p class="contact-info__text"><strong>Email:</strong> <a href="mailto:hello@damiettacraft.com" class="contact-info__link">hello@damiettacraft.com</a></p>
+
+          <h3 class="contact-info__title mt-8">Showroom Address</h3>
+          <p class="contact-info__address">123 Furniture District,<br>Damietta, Egypt</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="header__logo">Damietta Craft</a>
+          <p class="mt-4 color-secondary">Crafted in Damietta. Built for a lifetime.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Shop</h3>
+          <ul class="footer__list">
+            <li><a href="gallery.html" class="footer__link">All Furniture</a></li>
+            <li><a href="collections.html" class="footer__link">Collections</a></li>
+            <li><a href="custom-order.html" class="footer__link">Custom Orders</a></li>
+            <li><a href="room-builder.html" class="footer__link">Room Builder</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">About</h3>
+          <ul class="footer__list">
+            <li><a href="about.html" class="footer__link">Our Story</a></li>
+            <li><a href="journal.html" class="footer__link">Journal</a></li>
+            <li><a href="showroom.html" class="footer__link">Showroom</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Need Help?</h3>
+          <ul class="footer__list">
+            <li><a href="contact.html" class="footer__link">Trade & Wholesale</a></li>
+            <li><a href="#" class="footer__link">Delivery & Returns</a></li>
+            <li><a href="#" class="footer__link">Care Guide</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__provenance">Handmade in Damietta, Egypt</p>
+        <div class="footer__provenance">© 2024 Damietta Craft. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-modal="true" role="dialog" aria-label="Image gallery">
+    <button id="lightbox-close" class="lightbox__close" aria-label="Close lightbox">×</button>
+    <div class="lightbox__content">
+      <img id="lightbox-img" src="" alt="Enlarged view">
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

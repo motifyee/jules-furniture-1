@@ -1,0 +1,17 @@
+/* /brand-personalities/mediterranean-warmth.css */
+:root {
+  --font-display: 'Zilla Slab', serif;
+  --font-body: 'Source Serif 4', serif;
+  --font-arabic: 'Cairo', sans-serif;
+
+  --color-background: #FBF4EA;
+  --color-surface: #FDFAF4;
+  --color-text-primary: #3A2E22;
+  --color-text-secondary: #7A6650;
+  --color-accent: #C4602A;
+  --color-accent-hover: #A34D1E;
+  --color-border: #E8D8C0;
+
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}

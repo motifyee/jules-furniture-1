@@ -1,0 +1,17 @@
+/* /brand-personalities/bold-contemporary.css */
+:root {
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-arabic: 'Tajawal', sans-serif;
+
+  --color-background: #FFFFFF;
+  --color-surface: #F5F5F5;
+  --color-text-primary: #0F0F0F;
+  --color-text-secondary: #6B6B6B;
+  --color-accent: #1A1A1A;
+  --color-accent-hover: #333333;
+  --color-border: #E0E0E0;
+
+  --radius-md: 0;
+  --radius-lg: 0;
+}

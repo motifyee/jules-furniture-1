@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Furniture | Damietta Craft</title>
+
+  <!-- Preload LCP Image -->
+
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/rtl.css">
+
+  <!-- Brand Personality Override -->
+  <link rel="stylesheet" href="../brand-personalities/artisan-heritage.css" id="brand-theme">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__nav">
+      <a href="index.html" class="header__logo">Damietta Craft</a>
+      <nav class="header__menu" aria-label="Main Navigation">
+        <a href="gallery.html" class="nav-link">Shop</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="custom-order.html" class="nav-link">Custom Orders</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="showroom.html" class="nav-link">Showroom</a>
+      </nav>
+      <div class="header__actions">
+        <button class="nav-link" aria-label="Search">Search</button>
+        <a href="#" class="nav-link" aria-label="Wishlist">Wishlist (0)</a>
+        <a href="#" class="nav-link" aria-label="Cart">Cart (0)</a>
+        <button id="lang-toggle" class="nav-link" aria-label="Toggle Language">عربي / EN</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="header__mobile-bar" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <span>🏠</span><span>Home</span>
+    </a>
+    <a href="gallery.html" class="mobile-nav-item">
+      <span>🛋️</span><span>Gallery</span>
+    </a>
+    <a href="#" class="mobile-nav-item">
+      <span>❤️</span><span>Wishlist</span>
+    </a>
+    <a href="#" class="mobile-nav-item">
+      <span>🛒</span><span>Cart</span>
+    </a>
+    <a href="#" class="mobile-nav-item" aria-label="Menu">
+      <span>☰</span><span>Menu</span>
+    </a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- GALLERY HEADER -->
+    <section class="gallery-header">
+      <div class="container scroll-reveal">
+        <h1 class="gallery-header__title">Living Room Collection</h1>
+        <p class="gallery-header__desc">Crafted with intent. Built to be the center of your home.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY LAYOUT -->
+    <section class="section container">
+      <div class="gallery-layout">
+
+        <!-- Filters Sidebar -->
+        <aside class="gallery-filters" role="search" aria-label="Product filters">
+          <div class="gallery-filters__title">Filters</div>
+          <!-- Filter Groups -->
+          <div class="gallery-filters__group">
+            <div class="gallery-filters__group-title">Material</div>
+            <label class="gallery-filters__label"><input type="checkbox"> Solid Wood</label>
+            <label class="gallery-filters__label"><input type="checkbox"> Upholstered</label>
+          </div>
+          <div class="gallery-filters__group">
+            <div class="gallery-filters__group-title">Wood Type</div>
+            <label class="gallery-filters__label"><input type="checkbox"> Walnut</label>
+            <label class="gallery-filters__label"><input type="checkbox"> Oak</label>
+            <label class="gallery-filters__label"><input type="checkbox"> Pine</label>
+          </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="gallery-main">
+          <div class="gallery-controls">
+            <div class="gallery-controls__count">Showing 24 of 87 pieces</div>
+            <select class="gallery-controls__sort" aria-label="Sort products">
+              <option>Sort by: Featured</option>
+              <option>Price: Low-High</option>
+              <option>Price: High-Low</option>
+            </select>
+          </div>
+
+          <div class="grid-3">
+            <!-- Product Card 1 -->
+            <a href="product.html" class="product-card scroll-reveal">
+              <div class="product-card__badge" style="border-top-color: var(--material-walnut);">Bestseller</div>
+              <button class="product-card__wishlist" aria-label="Add Malak Walnut Dining Table to wishlist" aria-pressed="false">♡</button>
+              <div class="product-card__image-wrap">
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+                  <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=600&q=80" alt="Malak Walnut Dining Table primary view" class="product-card__image product-card__image--primary" loading="lazy" width="600" height="750">
+                </picture>
+                <picture>
+                  <source type="image/avif" srcset="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+                  <source type="image/webp" srcset="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+                  <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=600&q=80" alt="Malak Walnut Dining Table lifestyle alternate view" class="product-card__image product-card__image--alt" loading="lazy" width="600" height="750">
+                </picture>
+              </div>
+              <div class="product-card__info">
+                <button class="btn btn--outline w-full mb-4 js-quick-view" data-id="product-1">Quick View</button>
+                <div class="product-card__material">Solid Walnut</div>
+                <h3 class="product-card__title">Malak Walnut Dining Table</h3>
+                <div class="product-card__price">EGP 24,500</div>
+              </div>
+            </a>
+
+            <!-- Product Card 2 -->
+            <a href="product.html" class="product-card scroll-reveal">
+              <div class="product-card__badge" style="border-top-color: var(--fabric-linen);">New Arrival</div>
+              <button class="product-card__wishlist" aria-label="Add Layla Linen Sofa to wishlist" aria-pressed="false">♡</button>
+              <div class="product-card__image-wrap">
+                <picture>
+            <source type="image/avif" srcset="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <source type="image/webp" srcset="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80" alt="Layla Linen Sofa primary view" class="product-card__image product-card__image--primary" loading="lazy" width="600" height="750">
+          </picture>
+                <picture>
+            <source type="image/avif" srcset="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <source type="image/webp" srcset="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="Layla Linen Sofa lifestyle alternate view" class="product-card__image product-card__image--alt" loading="lazy" width="600" height="750">
+          </picture>
+              </div>
+              <div class="product-card__info">
+                <button class="btn btn--outline w-full mb-4 js-quick-view" data-id="product-1">Quick View</button>
+                <div class="product-card__material">Oak Frame / Linen Blend</div>
+                <h3 class="product-card__title">Layla Linen Sofa</h3>
+                <div class="product-card__price">EGP 32,000</div>
+              </div>
+            </a>
+
+            <!-- Product Card 3 -->
+            <a href="product.html" class="product-card scroll-reveal">
+               <button class="product-card__wishlist" aria-label="Add Farouk Oak Bookshelf to wishlist" aria-pressed="false">♡</button>
+               <div class="product-card__image-wrap">
+                 <picture>
+            <source type="image/avif" srcset="https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <source type="image/webp" srcset="https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <img src="https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=600&q=80" alt="Farouk Oak Bookshelf primary view" class="product-card__image product-card__image--primary" loading="lazy" width="600" height="750">
+          </picture>
+                 <picture>
+            <source type="image/avif" srcset="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <source type="image/webp" srcset="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=1600 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=80" alt="Farouk Oak Bookshelf lifestyle alternate view" class="product-card__image product-card__image--alt" loading="lazy" width="600" height="750">
+          </picture>
+               </div>
+               <div class="product-card__info">
+                <button class="btn btn--outline w-full mb-4 js-quick-view" data-id="product-1">Quick View</button>
+                 <div class="product-card__material">Solid Oak</div>
+                 <h3 class="product-card__title">Farouk Oak Bookshelf</h3>
+                 <div class="product-card__price">EGP 18,900</div>
+               </div>
+            </a>
+          </div>
+
+          <div class="text-center mt-8">
+            <button class="btn btn--outline">Load More Pieces</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Quick View Panel -->
+  <div id="quick-view-panel" class="quick-view-panel" aria-modal="true" role="dialog" aria-label="Quick View">
+    <div class="quick-view-panel__overlay" id="quick-view-close-overlay"></div>
+    <div class="quick-view-panel__content">
+      <button class="quick-view-panel__close" id="quick-view-close" aria-label="Close panel">&times;</button>
+      <div id="quick-view-body">
+        <!-- JS populates product info here -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="header__logo">Damietta Craft</a>
+          <p class="mt-4 color-secondary">Crafted in Damietta. Built for a lifetime.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Shop</h3>
+          <ul class="footer__list">
+            <li><a href="gallery.html" class="footer__link">All Furniture</a></li>
+            <li><a href="collections.html" class="footer__link">Collections</a></li>
+            <li><a href="custom-order.html" class="footer__link">Custom Orders</a></li>
+            <li><a href="room-builder.html" class="footer__link">Room Builder</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">About</h3>
+          <ul class="footer__list">
+            <li><a href="about.html" class="footer__link">Our Story</a></li>
+            <li><a href="journal.html" class="footer__link">Journal</a></li>
+            <li><a href="showroom.html" class="footer__link">Showroom</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Need Help?</h3>
+          <ul class="footer__list">
+            <li><a href="contact.html" class="footer__link">Trade & Wholesale</a></li>
+            <li><a href="#" class="footer__link">Delivery & Returns</a></li>
+            <li><a href="#" class="footer__link">Care Guide</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__provenance">Handmade in Damietta, Egypt</p>
+        <div class="footer__provenance">© 2024 Damietta Craft. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-modal="true" role="dialog" aria-label="Image gallery">
+    <button id="lightbox-close" class="lightbox__close" aria-label="Close lightbox">×</button>
+    <div class="lightbox__content">
+      <img id="lightbox-img" src="" alt="Enlarged view">
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

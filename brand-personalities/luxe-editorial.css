@@ -1,0 +1,20 @@
+/* /brand-personalities/luxe-editorial.css */
+:root {
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Jost', sans-serif;
+  --font-arabic: 'Scheherazade New', serif;
+
+  --color-background: #0C0A08;
+  --color-surface: #161210;
+  --color-surface-raised: #1A1512;
+  --color-text-primary: #F5F0E8;
+  --color-text-secondary: #A89880;
+  --color-accent: #C9903A;
+  --color-accent-hover: #E0A84A;
+  --color-border: #2A2420;
+
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-pill: 0;
+}

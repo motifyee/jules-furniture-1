@@ -1,0 +1,23 @@
+/* /css/rtl.css */
+[dir="rtl"] {
+  text-align: start;
+}
+
+[dir="rtl"] .header__nav {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .product-card__badge {
+  left: auto;
+  right: var(--space-3);
+}
+
+[dir="rtl"] .product-card__wishlist {
+  right: auto;
+  left: var(--space-3);
+}
+
+[dir="rtl"] .testimonial-card__avatar {
+  margin-inline-end: 0;
+  margin-inline-start: var(--space-3);
+}

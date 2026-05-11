@@ -1,0 +1,18 @@
+/* /brand-personalities/artisan-heritage.css */
+:root {
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Source Serif 4', serif;
+  --font-arabic: 'Amiri', serif;
+
+  --color-background: #F5EDE0;
+  --color-surface: #FDFAF5;
+  --color-text-primary: #2A1F14;
+  --color-text-secondary: #6B5340;
+  --color-accent: #8B5E3C;
+  --color-accent-hover: #6E4A2E;
+  --color-border: #E0D0C0;
+
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --radius-pill: 4px;
+}
